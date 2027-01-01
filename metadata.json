@@ -1,0 +1,6 @@
+{
+  "name": "SIMONE 2WAY RADIO",
+  "description": "One Team. One Channel. Instant Communication. Secure push-to-talk communication platform for construction teams, site administration, and hardware RF gateway readiness.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
